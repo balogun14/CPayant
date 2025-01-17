@@ -15,8 +15,6 @@ import ButtonIcon from 'src/view/shared/ButtonIcon';
 import InputFormItem from 'src/view/shared/form/items/InputFormItem';
 import * as yup from 'yup';
 import { yupResolver } from '@hookform/resolvers/yup';
-import SocialButtons from 'src/view/auth/styles/SocialButtons';
-import config from 'src/config';
 import { useLocation } from 'react-router-dom';
 import queryString from 'query-string';
 import Message from 'src/view/shared/message';

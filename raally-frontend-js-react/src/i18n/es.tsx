@@ -623,6 +623,8 @@ const es = {
     },
     fields: {
       theme: 'Tema',
+      backgroundImages:"Imagen de Fondo"
+
     },
     colors: {
       default: 'Dark',
@@ -685,6 +687,7 @@ const es = {
     '404': 'Lo sentimos, la página que visitaste no existe',
     '500': 'Lo sentimos, el servidor informa un error',
     '429': 'Ops, ocurrió un error.',
+    '400': 'Lo sentimos, no reconocemos tus credenciales',
     backToHome: 'Volver a Inicio',
     forbidden: {
       message: 'Prohibido',

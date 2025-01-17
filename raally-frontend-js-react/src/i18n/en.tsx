@@ -606,7 +606,8 @@ const en = {
         'Settings successfully saved. The page will reload in {0} seconds for changes to take effect.',
     },
     fields: {
-      theme: 'Theme'
+      theme: 'Theme',
+      backgroundImages:"Background Image"
     },
     colors: {
       default: 'Dark',
@@ -670,11 +671,12 @@ const en = {
     404: 'Sorry, the page you visited does not exist',
     500: 'Sorry, the server is reporting an error',
     429: 'Ops, an error occurred.',
+    400: 'Sorry, we don\'t recognize your credentials',
     forbidden: {
       message: 'Forbidden',
     },
     validation: {
-      message: 'An error occurred',
+      message: 'one or more validation error occured',
     },
     defaultErrorMessage: 'Ops, an error occurred',
   },

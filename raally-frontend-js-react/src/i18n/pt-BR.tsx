@@ -609,6 +609,7 @@ const ptBR = {
     },
     fields: {
       theme: 'Tema',
+      backgroundImages:"Imagem de Fundo"
     },
     colors: {
       default: 'Escuro',
@@ -672,6 +673,7 @@ const ptBR = {
     404: 'Desculpe, a página que você visitou não existe',
     500: 'Desculpe, o servidor está relatando um erro',
     429: 'Ops, ocorreu um erro.',
+    400: 'Desculpe, não reconhecemos suas credenciais',
     forbidden: {
       message: 'Acesso negado',
     },
