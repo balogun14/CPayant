@@ -104,7 +104,15 @@ function JobTitleForm(props) {
               />{' '}
               {i18n('common.save')}
             </button>
-
+            <button
+              className="btn btn-light"
+              type="button"
+              disabled={props.saveLoading}
+              onClick={onReset}
+            >
+              <i className="fas fa-undo"></i>{' '}
+              {i18n('common.reset')}
+            </button>
             {props.onCancel ? (
               <button
                 className="btn btn-light"
@@ -116,16 +124,6 @@ function JobTitleForm(props) {
                 {i18n('common.cancel')}
               </button>
             ) : null}
-
-            <button
-              className="btn btn-light"
-              type="button"
-              disabled={props.saveLoading}
-              onClick={onReset}
-            >
-              <i className="fas fa-undo"></i>{' '}
-              {i18n('common.reset')}
-            </button>
           </div>
         </form>
       </FormProvider>
