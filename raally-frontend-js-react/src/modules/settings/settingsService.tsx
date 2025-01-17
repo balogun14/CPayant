@@ -3,7 +3,11 @@ import AuthCurrentTenant from 'src/modules/auth/authCurrentTenant';
 
 export default class SettingsService {
   static applyThemeFromTenant() {
-    this.applyTheme('default');
+    this.find().then(settings => {
+      this.applyTheme(settings.theme || 'default');
+    }).catch(() => {
+      this.applyTheme('default');
+    });
   }
 
   static async find() {
@@ -12,6 +16,9 @@ export default class SettingsService {
     const response = await authAxios.get(
       `/tenant/${tenantId}/settings`,
     );
+    if (response.data && response.data.theme) {
+      this.applyTheme(response.data.theme);
+    }
 
     return response.data;
   }
@@ -26,10 +33,16 @@ export default class SettingsService {
       `/tenant/${tenantId}/settings`,
       body,
     );
+    if (settings.theme) {
+      this.applyTheme(settings.theme);
+    }
     return response.data;
   }
 
   static applyTheme(color) {
+    if (!color) {
+      color = 'default';
+    }
     const oldLink = document.getElementById('theme-link');
 
     if (oldLink) {
